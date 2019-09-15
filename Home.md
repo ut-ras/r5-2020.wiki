@@ -3,3 +3,4 @@
 ## Important Links
 
 * [Software design doc](https://www.overleaf.com/4573137116jqfpwvhszxxk)
+* [Coding style guide](coding-style-guide)
