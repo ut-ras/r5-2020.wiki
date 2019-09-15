@@ -2,4 +2,4 @@
 
 ## Important Links
 
-* [Control system design doc](https://www.overleaf.com/4573137116jqfpwvhszxxk)
+* [Software design doc](https://www.overleaf.com/4573137116jqfpwvhszxxk)
