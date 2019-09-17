@@ -102,4 +102,4 @@ public:
 * `PascalCase` classes, `snake_case` methods and variables
 * Variables that should be treated as constant are `ALL_CAPS`
 
-Optionally, though highly recommended, [Blacken](https://github.com/psf/black) your Python code..
+Optionally, though highly recommended, [Blacken](https://github.com/psf/black) your Python code.
