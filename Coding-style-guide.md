@@ -96,6 +96,10 @@ public:
 
 ## Python
 
-Python code should comply with the [PEP 8](https://www.python.org/dev/peps/pep-0008/) standard.
+* Python 3, never Python 2
+* Comply with [PEP 8](https://www.python.org/dev/peps/pep-0008/) standards
+* 80 character line limit, soft tabbing, two spaces per tab
+* `PascalCase` classes, `snake_case` methods and variables
+* Variables that should be treated as constant are `ALL_CAPS`
 
-All Python code shall be [Blackened](https://github.com/psf/black).
+Optionally, though highly recommended, [Blacken](https://github.com/psf/black) your Python code..
